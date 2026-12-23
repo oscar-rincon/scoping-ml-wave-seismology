@@ -7,8 +7,8 @@ email: os.rinconc@gmail.com
 github: https://github.com/orincon
 
 This script analyzes publication data from Scopus related to numerical methods,
-machine learning, and wave propagation between 2010 and 2024. It also integrates
-Google Trends data to compare the popularity of Python frameworks (TensorFlow,
+machine learning, and wave propagation between 2010 and 2025. It also integrates
+Google Trends data (2015-2025, topic entities) to compare the popularity of Python frameworks (TensorFlow,
 PyTorch, JAX). The results are visualized in a grid of plots and exported
 as PDF and SVG figures.
 """
@@ -37,11 +37,11 @@ from plotting import *  # Importar utilidades de trazado personalizadas
 def read_csv_data(path):
     return pd.read_csv(path, skiprows=6, delimiter=',')
 
-df_ml = read_csv_data('data/ml_scopus_2025_10_11.csv')
-df_nm = read_csv_data('data/nm_scopus_2025_10_11.csv')
-df_nm_ml = read_csv_data('data/nm_ml_scopus_2025_10_11.csv')
-df_waves = read_csv_data('data/wave_scopus_2025_10_11.csv')
-df_total = read_csv_data('data/total_scopus_2025_10_11.csv')
+df_ml = read_csv_data('data/ml_scopus_2026.csv')
+df_nm = read_csv_data('data/nm_scopus_2026.csv')
+df_nm_ml = read_csv_data('data/nm_ml_scopus_2026.csv')
+df_waves = read_csv_data('data/wave_scopus_2026.csv')
+df_total = read_csv_data('data/total_scopus_2026.csv')
 
 # Extract and filter columns 
 def extract_columns(df):
@@ -53,8 +53,8 @@ years_nm_ml, works_nm_ml = extract_columns(df_nm_ml)
 years_waves, works_waves = extract_columns(df_waves)
 years_total, works_total = extract_columns(df_total)
 
-# Filter for 2010–2024
-def filter_range(years, works, start=2010, end=2024):
+# Filter for 2010–2025
+def filter_range(years, works, start=2010, end=2025):
     mask = (years >= start) & (years <= end)
     return years[mask], works[mask]
 
@@ -113,9 +113,9 @@ ax1.set_xlabel("Year")
 ax1.set_ylabel(r"Publications fraction ($\times 10^{-2}$)")
 ax1.set_yticks(np.arange(0, max(data_relative_nm_ml['WORKS']*1e2)*1.2, 2))
 ax1.set_yticklabels(np.arange(0, max(data_relative_nm_ml['WORKS']*1e2)*1.2, 2))
-ax1.set_xticks(np.arange(2010, 2025, 2))
-ax1.set_xticklabels(np.arange(2010, 2025, 2))
-ax1.set_xlim(2009.5, 2024.5)
+ax1.set_xticks(np.arange(2011, 2026, 2))
+ax1.set_xticklabels(np.arange(2011, 2026, 2))
+ax1.set_xlim(2009.5, 2025.5)
 ax1.set_ylim(0, max(data_relative_nm_ml['WORKS']*1e2) * 1.2)
 ax1.spines['top'].set_visible(False)
 ax1.spines['right'].set_visible(False)
@@ -133,9 +133,9 @@ ax2.set_ylabel(r"Publications fraction ($\times 10^{-4}$)")
 ticks = np.linspace(0, max(data_relative_waves['WORKS']*1e4)*1.1, 5)
 ax2.set_yticks(ticks)
 ax2.set_yticklabels([f"{t:.2f}" for t in ticks])
-ax2.set_xticks(np.arange(2010, 2025, 2))
-ax2.set_xticklabels(np.arange(2010, 2025, 2))
-ax2.set_xlim(2009.5, 2024.5)
+ax2.set_xticks(np.arange(2011, 2026, 2))
+ax2.set_xticklabels(np.arange(2011, 2026, 2))
+ax2.set_xlim(2009.5, 2025.5)
 ax2.set_ylim(0, max(data_relative_waves['WORKS'])*1e4 * 1.1)
 ax2.spines['top'].set_visible(False)
 ax2.spines['right'].set_visible(False)
@@ -185,7 +185,7 @@ tick_positions = [pd.Timestamp(f"{y}-01-01") for y in years_line]
 ax4.set_xticks(tick_positions)
 ax4.set_xticklabels(years_line)
 ax4.set_yticks(np.arange(0, 1.1*100, 20))
-ax4.set_xlim(df['Month'].min(), pd.Timestamp("2025-03-01"))
+ax4.set_xlim(df['Month'].min(), df['Month'].max() + pd.DateOffset(months=2))
 ax4.set_ylim(-0.05*100, 1*100)
 ax4.set_ylabel("Interest over time (%)", fontsize=8)
 ax4.set_xlabel("Year", fontsize=8)

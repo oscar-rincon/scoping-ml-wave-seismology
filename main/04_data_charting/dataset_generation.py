@@ -4,6 +4,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
+from search_update import LEGACY_SELECTED_DATASET
 
  
 # Leer los archivos CSV
@@ -214,6 +215,6 @@ publications = publications.sort_values(
 
 # Save
 publications.to_csv(
-    "data/selected_piml_wave_propagation_seismology_review_dataset.csv",
+    LEGACY_SELECTED_DATASET,
     index=False
 )

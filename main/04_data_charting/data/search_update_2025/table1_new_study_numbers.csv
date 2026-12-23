@@ -1,0 +1,19 @@
+Record ID,Table number,Citation key,Table bias category,Category source
+https://openalex.org/W4388726199,6,li_solving_2023,Observational bias,assigned by the review authors
+https://openalex.org/W4408961392,7,huang_learned_2025,Observational bias,study extraction
+https://openalex.org/W2785000966,11,richardson_seismic_2018,Inductive bias,assigned by the review authors
+https://openalex.org/W3208259041,18,zhu_integrating_2021,Inductive bias,assigned by the review authors
+https://openalex.org/W3035842227,20,moseley_solving_2020,Learning bias,assigned by the review authors
+https://openalex.org/W3153949322,21,song_wavefield_2022,Learning bias,assigned by the review authors
+https://openalex.org/W4226244456,23,rasht-beheshtPhysicsInformedNeuralNetworks2022,Learning bias,assigned by the review authors
+W4388626883,24,ren_seismicnet_2024,Learning bias,assigned by the review authors
+https://openalex.org/W4306295065,31,sun_accelerating_2022,Observational bias,assigned by the review authors
+W2912052494,38,yang_deep-learning_2019,Observational bias,study extraction
+https://openalex.org/W4293803871,39,deng_openfwi_2022,Observational bias,assigned by the review authors
+https://openalex.org/W4415687144,40,zou_ambient_2025,Observational bias,study extraction
+doi:10.1029/2024ea004107,43,taufik_latent_2025,Learning bias,study extraction
+https://openalex.org/W4415282114,48,perrone_integrating_2025,Observational bias,assigned by the review authors
+W4315701818,51,obrien_imaging_2023,Observational bias,study extraction
+https://openalex.org/W4400104539,53,li_globaltomo_2025,Observational bias,study extraction
+https://openalex.org/W4413077856,55,kong_reducing_2025,Observational bias,assigned by the review authors
+doi:10.1080/19648189.2024.2393883,58,lehmann_uncertainty_2024,Observational bias,study extraction

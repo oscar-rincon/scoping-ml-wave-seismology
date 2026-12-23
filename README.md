@@ -1,6 +1,6 @@
 # A Scoping Review of Machine Learning Approaches for Wave Propagation Modeling in Seismology 
 
-This repository contains the scripts used to generate the figures presented in the scoping review. It aims to promote reproducibility by providing the computational resources required to reproduce the reported analyses and visualizations. 
+This repository contains the scripts and data used to reproduce the scoping review's analyses and figures, including the literature search update through 2025 and the 60 studies in manuscript Table 1.
 
 ![Graphical abstract](figures/graphical_abstract_scoping_review.svg)
 
@@ -58,34 +58,40 @@ True          →  GPU is available and correctly detected
 
 NVIDIA RTX 2000 Ada Generation Laptop GPU  →  Your GPU model
 
-To verify the packages installed in your `ml-seismic-waves-env-env` conda environment, you can use the following command:
+To verify the packages installed in your `ml-seismic-waves-env` conda environment, run:
 
  ```
 conda list -n ml-seismic-waves-env
  ```
 
-# Repository Organisation
+## Repository Organisation
 
-`main/`:
+- [Finite differences for the 2D Helmholtz equation](main/01_finite_difference_Helmholtz2D/): standard numerical method example.
 
-- `01_finite_difference_Helmholtz2D/`: Ilustrative example of standard methods sampling.
+  ![Finite-difference convergence](main/01_finite_difference_Helmholtz2D/figs/helmholtz2D_convergence.svg)
 
- 
+- [Publication and framework trends](main/02_publication_trends_ml_wave_frameworks/): Scopus and Google Trends data through 2025.
 
-- `02_publication_trends_ml_wave_frameworks/`: Plots of the current trends of the field of study in the review.
+  ![Publication and framework trends](main/02_publication_trends_ml_wave_frameworks/figs/publication_trends_ml_wave_frameworks.svg)
 
- 
-- `03_universal_approximation_demo/`: Ilustrative example of the Universal Approximation Theorem.
+- [Universal approximation](main/03_universal_approximation_demo/): a single-hidden-layer network example.
 
- 
-- `04_data_charting/`: Charting data obtained from the review search.
+  ![Universal approximation example](main/03_universal_approximation_demo/figs/universal_approximation_demo.svg)
 
- 
-- `05_seismic_inverse/`: Illustrative example of seismic inversion.
+- [Data charting](main/04_data_charting/): the 60-study dataset, search audit, and scripts to regenerate the [manuscript charts](main/04_data_charting/figs/update_2025/) and [updated search workflow](figures/scheme_workflow_review_update.pdf).
 
- 
-- `06_PINNs_Helmholz2D/`: Illustrative example of PINNs sampling.
+  ![Document types and publications per year for the 60 included studies](main/04_data_charting/figs/update_2025/item_types_and_publications_per_year.svg)
 
- ## Citation
+- [Seismic inversion](main/05_seismic_inverse/): seismic inversion example and Overthrust velocity model.
+
+  ![Seismic inversion example](main/05_seismic_inverse/figs/seismic_inverse.svg)
+
+- [PINNs for the 2D Helmholtz equation](main/06_PINNs_Helmholz2D/): convergence and comparisons with finite differences.
+
+  ![PINN convergence](main/06_PINNs_Helmholz2D/figs/pinn_helmholtz2D_convergence.svg)
+
+The [PRISMA-ScR checklist (DOCX)](PRISMA-ScR-Fillable-Checklist.docx) has the current manuscript page references. The [PDF](PRISMA-ScR-Fillable-Checklist.pdf) is from the prior revision.
+
+## Citation
 
 If you use this repository, its methods, or any of its figures, please cite the relevant work listed in [CITATIONS.md](CITATIONS.md).  

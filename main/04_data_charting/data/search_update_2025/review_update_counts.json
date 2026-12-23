@@ -1,0 +1,70 @@
+{
+  "count_unit": "exported bibliographic records, DOI deduplicated",
+  "export_rows": {
+    "OpenAlex": 186,
+    "Scopus": 163,
+    "Web of Science": 88
+  },
+  "retained_export_rows": {
+    "OpenAlex": 157,
+    "Scopus": 162,
+    "Web of Science": 87
+  },
+  "unique_source_records": {
+    "OpenAlex": 155,
+    "Scopus": 156,
+    "Web of Science": 87
+  },
+  "database_union": 218,
+  "database_venn": {
+    "Web of Science": 14,
+    "OpenAlex | Scopus | Web of Science": 48,
+    "OpenAlex | Scopus": 59,
+    "Scopus": 29,
+    "Scopus | Web of Science": 20,
+    "OpenAlex": 43,
+    "OpenAlex | Web of Science": 5
+  },
+  "all_candidate_union": 2381,
+  "registry_filter_failures": 742,
+  "snowballing_edges": 2960,
+  "snowballing_metadata_records": 2232,
+  "missing_citation_metadata": 16,
+  "screening_complete": false,
+  "version_note": "Different DOIs are retained as separate records unless a publication version is verified",
+  "archive_note": "Original exports contain 154 and 125 rows. Historical hit counts 163 and 142 are not re-created.",
+  "assessed_pdfs": 123,
+  "decisions": {
+    "eligible": 34,
+    "excluded": 89
+  },
+  "eligible_records": 34,
+  "original_studies": 40,
+  "verified_provisional_studies": 58,
+  "new_verified_studies": 18,
+  "eligible_not_added": 16,
+  "reviewer_suggested_listed_separately": 5,
+  "unassessed_within_limits": 1476,
+  "publication_years": {
+    "2018": 3,
+    "2019": 5,
+    "2020": 6,
+    "2021": 6,
+    "2022": 8,
+    "2023": 13,
+    "2024": 11,
+    "2025": 6
+  },
+  "problem_types": {
+    "Inverse": 31,
+    "Forward and inverse": 13,
+    "Forward": 14
+  },
+  "document_types": {
+    "preprint": 18,
+    "journalArticle": 32,
+    "conferencePaper": 7,
+    "bookSection": 1
+  },
+  "remaining_record_screening": "pending"
+}

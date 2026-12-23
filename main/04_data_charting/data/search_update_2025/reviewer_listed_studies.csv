@@ -1,0 +1,6 @@
+Record ID,Table number,Citation key,Evidence limitation
+W4226244456,23,rasht-beheshtPhysicsInformedNeuralNetworks2022,Efficiency is claimed in the abstract and training-cost information is reported, but there is no measured comparison with SpecFem2D.
+W4388626883,24,ren_seismicnet_2024,The cost discussion concerns PINN configuration; there is no numerical-versus-PINN cost comparison.
+W4415282114,48,perrone_integrating_2025,Training and inference times are reported, but no SEM3D runtime comparison is given.
+W4315701818,51,obrien_imaging_2023,A qualitative acceleration claim is made, but no timing or hardware details are reported.
+W4413077856,55,kong_reducing_2025,Reported timings compare FNO training strategies rather than FNO with the spectral-element method.

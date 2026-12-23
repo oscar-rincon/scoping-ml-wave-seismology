@@ -1,4 +1,7 @@
 # === Custom ignores ===
+# Keep retrieved article PDFs and the API response cache local.
+/main/04_data_charting/data/search_update_2025/pdfs/
+/main/04_data_charting/data/search_update_2025/api_responses/
 # Ignore all generated PDF files
  
 /main/bibliometric_analysis_trends_gaps/papers_pdfs/*.pdf

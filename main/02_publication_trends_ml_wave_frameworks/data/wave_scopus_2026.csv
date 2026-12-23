@@ -1,0 +1,24 @@
+﻿Scopus-10-Analyze-Year
+
+"Your query : (TITLE-ABS-KEY( (""machine learning"" OR ""neural networks"" OR ""deep learning"" OR ""physics-informed neural networks"") AND (modeling OR modelling OR model OR simulation) AND (""wave propagation"" OR ""wave equation"") ) AND PUBYEAR > 2009 AND PUBYEAR < 2026)"
+
+
+Number of results : 10
+
+"YEAR",
+"2025","728"
+"2024","520"
+"2023","419"
+"2022","330"
+"2021","266"
+"2020","172"
+"2019","132"
+"2018","83"
+"2017","58"
+"2016","33"
+"2015","32"
+"2014","35"
+"2013","23"
+"2012","13"
+"2011","29"
+"2010","26"

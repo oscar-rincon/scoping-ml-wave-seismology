@@ -1,0 +1,35 @@
+Record ID,Citation key,Added,Reason
+W2912052494,yang_deep-learning_2019,yes,Measured run times for the learned and the numerical method on the same task.
+https://openalex.org/W4306295065,sun_accelerating_2022,yes,Measured run times for the learned and the numerical method on the same task. Includes field data.
+https://openalex.org/W4293803871,deng_openfwi_2022,yes,Measured run times for the learned and the numerical method on the same task. The total cost includes training.
+https://openalex.org/W4388726199,li_solving_2023,yes,Measured run times for the learned and the numerical method on the same task. The break-even number of models includes training.
+doi:10.1080/19648189.2024.2393883,lehmann_uncertainty_2024,yes,Measured run times for the learned and the numerical method on the same task. The break-even number of predictions includes data generation and training.
+https://openalex.org/W4415687144,zou_ambient_2025,yes,Measured run times for the learned and the numerical method on the same task. Same GPU for both methods.
+https://openalex.org/W4400104539,li_globaltomo_2025,yes,Measured run times for the learned and the numerical method on the same task. Three-dimensional global model.
+https://openalex.org/W4408961392,huang_learned_2025,yes,Measured run times for the learned and the numerical method on the same task.
+https://openalex.org/W2785000966,richardson_seismic_2018,yes,Suggested by the reviewer.
+https://openalex.org/W3208259041,zhu_integrating_2021,yes,Measured conventional-FWI and NNFWI iteration times on the same platform; distinct from the reviewer-suggested ADSeismic study.
+https://openalex.org/W3035842227,moseley_solving_2020,yes,Suggested by the reviewer.
+https://openalex.org/W3153949322,song_wavefield_2022,yes,Suggested by the reviewer.
+doi:10.1029/2024ea004107,taufik_latent_2025,yes,Measured run times for the learned and the numerical method on the same task.
+https://openalex.org/W4226244456,rasht-beheshtPhysicsInformedNeuralNetworks2022,yes,Reviewer-suggested study reporting a computational-efficiency claim and training-cost information; the evidence is documented without treating the claim as a measured speed-up.
+W4388626883,ren_seismicnet_2024,yes,Reviewer-suggested study with a computational-cost discussion; no numerical-versus-PINN cost comparison is reported.
+https://openalex.org/W4415282114,perrone_integrating_2025,yes,Reviewer-suggested study reporting training and inference times; no SEM3D runtime comparison is reported.
+https://openalex.org/W4315701818,obrien_imaging_2023,yes,Reviewer-suggested study making a qualitative acceleration claim; no timing or hardware is reported.
+https://openalex.org/W4413077856,kong_reducing_2025,yes,Reviewer-suggested study reporting training-strategy timings; no spectral-element runtime comparison is reported.
+W7117749335,wang_deep_2025,no,Marchenko equation.
+https://openalex.org/W4413212113,zhang_rapid_2024,no,Eikonal equation.
+W3015062287,smith_eikonet_2021,no,Eikonal equation.
+W3173375283,smith_hyposvi_2021,no,Eikonal equation.
+https://openalex.org/W4384304568,agata_bayesian_2023,no,Eikonal equation.
+https://openalex.org/W3036204456,freitas_encoder-decoder_2021,no,"The cost reduction is estimated from the number of solves, not measured."
+W3034092751,liu_deep_2020,no,"The cost comparison is a complexity estimate, not measured."
+https://openalex.org/W4302760192,piras_towards_2022,no,The numerical cost is an order-of-magnitude estimate.
+https://openalex.org/W3197851495,chen_seismic_2021,no,The efficiency comparison is qualitative.
+https://openalex.org/W4220934948,alali_deep_2022,no,The efficiency comparison is qualitative.
+https://openalex.org/W3138534629,spurio-mancini_accelerating_2021,no,The run times were measured on different hardware (laptop CPU and GPU).
+https://openalex.org/W4319300864,abbas_frequency-velocity_2023,no,The compared inversions differ in dimensionality and hardware.
+https://openalex.org/W3145102963,zeng_inversionnet3d_2022,no,The learned cost is reported in FLOPs and the numerical cost in wall time.
+https://openalex.org/W4399510880,xie_stochastic_2024,no,The compared samplers use different sample and iteration budgets.
+https://openalex.org/W4416777929,sun_fully_2025,no,The study reports no reduction in run time or memory.
+https://openalex.org/W7125730171,revelo_multiscale_2025,no,The run times are compared at different final losses.

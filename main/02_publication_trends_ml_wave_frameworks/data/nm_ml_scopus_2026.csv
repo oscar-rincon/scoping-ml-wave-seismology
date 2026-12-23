@@ -1,0 +1,24 @@
+﻿Scopus-10-Analyze-Year
+
+"Your query : (TITLE-ABS-KEY( (""machine learning"" OR ""neural networks"" OR ""deep learning"" OR ""physics-informed neural networks"" OR ""finite differences"" OR ""finite difference method"" OR ""finite elements"" OR ""finite element method"" OR ""finite volumes"" OR ""spectral methods"" OR ""pseudo-spectral"") AND (modeling OR modelling OR model OR simulation) ) AND PUBYEAR > 2009 AND PUBYEAR < 2026)"
+
+
+Number of results : 10
+
+"YEAR",
+"2025","378298"
+"2024","303526"
+"2023","242096"
+"2022","203533"
+"2021","163751"
+"2020","128500"
+"2019","105634"
+"2018","78066"
+"2017","61698"
+"2016","50635"
+"2015","44900"
+"2014","45639"
+"2013","42745"
+"2012","40684"
+"2011","39153"
+"2010","35945"

@@ -1,0 +1,24 @@
+﻿Scopus-10-Analyze-Year
+
+"Your query : (TITLE-ABS-KEY( (""finite differences"" OR ""finite difference method"" OR ""finite elements"" OR ""finite element method"" OR ""finite volumes"" OR ""spectral methods"" OR ""pseudo-spectral"") AND (modeling OR modelling OR model OR simulation) ) AND PUBYEAR > 2009 AND PUBYEAR < 2026)"
+
+
+Number of results : 10
+
+"YEAR",
+"2025","50665"
+"2024","47819"
+"2023","44530"
+"2022","42914"
+"2021","40536"
+"2020","37128"
+"2019","37092"
+"2018","34134"
+"2017","32100"
+"2016","29587"
+"2015","28138"
+"2014","30001"
+"2013","28226"
+"2012","26941"
+"2011","25161"
+"2010","22441"

@@ -11,3 +11,7 @@ dependencies:
   - seaborn==0.11.2
   - wordcloud==1.9.6
   - nltk==3.9.2
+  - lxml
+  - matplotlib-venn
+  - openpyxl
+  - xlrd

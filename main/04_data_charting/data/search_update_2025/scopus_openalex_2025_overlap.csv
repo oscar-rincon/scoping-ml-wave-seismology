@@ -1,0 +1,47 @@
+Title,DOI,Scopus EID,Scopus document type,OpenAlex ID,Match basis,In Scopus 2025 search,In OpenAlex 2025 search
+Fully automatic differentiation with coupling deep neural networks for full-waveform inversion,10.36922/jse025410085,2-s2.0-105037557609,Article,https://openalex.org/W4416777929,DOI,True,True
+Accelerating the convergence of physics-informed neural networks for seismic wave simulation,10.1190/geo2024-0264.1,2-s2.0-85219748943,Article,https://openalex.org/W4404962134,DOI,True,True
+First-Arrival Constrained Physics-Informed Recurrent Neural Networks for Initial Model-Insensitive Full Waveform Inversion in Vertical Seismic Profiling,10.3390/app15105757,2-s2.0-105006702057,Article,https://openalex.org/W4410563809,DOI,True,True
+Generative AI prior and posterior sampling for seismic imaging,10.3997/2214-4609.202510982,2-s2.0-105035355407,Conference paper,https://openalex.org/W7162307131,DOI,True,True
+Resource-Efficient Acoustic Full-Waveform Inversion via Dual-Branch Physics-Informed RNN with Scale Decomposition,10.3390/app15020941,2-s2.0-85215697842,Article,https://openalex.org/W4406663198,DOI,True,True
+Solution and application of two-dimensional seismic wavefield evolution based on physics-informed neural networks,10.1016/j.engappai.2025.110652,2-s2.0-105000594868,Article,https://openalex.org/W4408803953,DOI,True,False
+Enhancing learning to solve multicomponent fractional viscoelastic equations with U-net Fourier neural operators,10.1093/jge/gxae110,2-s2.0-85214555185,Article,https://openalex.org/W4403411964,DOI,True,False
+A Data-Driven High-Resolution Imaging Based on the Cost-Effective Construction of Point-Spread Functions,10.1111/1365-2478.70086,2-s2.0-105018593637,Article,https://openalex.org/W4414927127,DOI,True,True
+Physics-Guided Self-Supervised Learning Full Waveform Inversion with Pretraining on Simultaneous Source,10.3390/jmse13061193,2-s2.0-105008941898,Article,https://openalex.org/W4411456536,DOI,True,True
+UHRS Elastic Inversion: Addressing Shear Property Limitations and Low-Frequency Model Constraints for CPT Predictions,10.3997/2214-4609.2025101688,2-s2.0-105035221783,Conference paper,https://openalex.org/W4412100608,DOI,True,True
+Deep learning-based self-supervised multiparameter inversion,10.1093/gji/ggaf332,2-s2.0-105016705283,Article,https://openalex.org/W4413770005,DOI,True,True
+Automatic Differentiation-Based Borehole Full-Waveform Inversion,10.1109/tgrs.2025.3611007,2-s2.0-105016484891,Article,https://openalex.org/W4414310242,DOI,True,False
+Deep Learning-Based Seismic Acquisition Pattern Design Guided by Velocity Model Imaging,10.1109/stsiva66383.2025.11156396,2-s2.0-105017820605,Conference paper,https://openalex.org/W4414272468,DOI,True,True
+Multiple-input Fourier Neural Operator (MIFNO) for source-dependent 3D elastodynamics,10.1016/j.jcp.2025.113813,2-s2.0-85217032145,Article,https://openalex.org/W4394907065,DOI,True,False
+Physics-Informed Neural Networks With Fourier Features for Seismic Wavefield Simulation in Time-Domain Nonsmooth Complex Media,10.1109/tgrs.2025.3581638,2-s2.0-105008968598,Article,https://openalex.org/W4411472325,DOI,True,True
+Extended Particle Weak-Form-Based Neural Networks for Seismic Modeling,10.1109/lgrs.2025.3550958,2-s2.0-105000178296,Article,https://openalex.org/W4408399709,DOI,True,True
+Automatic Differentiation-Based Full Waveform Inversion With Flexible Workflows,10.1029/2024jh000542,2-s2.0-105030177882,Article,https://openalex.org/W4408570670,DOI,True,True
+A wavefield decomposition-guided deep-learning framework for removing smearing artifacts from VSP RTM,10.1093/jge/gxaf079,2-s2.0-105011865794,Article,https://openalex.org/W4411723144,DOI,True,True
+Learned frequency-domain scattered wavefield solutions using neural operators,10.1093/gji/ggaf113,2-s2.0-105002701356,Article,https://openalex.org/W4408961392,DOI,True,False
+Wave Equation Travel Time Tomography for High-Resolution Near-Surface Survey,10.3997/2214-4609.202510156,2-s2.0-105035291727,Conference paper,https://openalex.org/W7162324504,DOI,True,True
+A Physically Regularized Neural Network-Based Full Waveform Inversion Method,10.1007/s11770-025-1264-2,2-s2.0-105020067522,Article,https://openalex.org/W4415651397,DOI,True,False
+Numerical Modeling of Elastic Wave Phenomena by the Grid-Characteristic Method on Chimera Computational Meshes,10.1134/s1063771024603194,2-s2.0-105022596444,Article,https://openalex.org/W7106238538,DOI,True,False
+Seismic Waveform Modelling with Fourier-based DeepONet,10.3997/2214-4609.202520060,2-s2.0-105035076813,Conference paper,https://openalex.org/W4413462189,DOI,True,True
+Compressional and shear wave velocity model building with DAS-VSP data,10.3997/2214-4609.2025101082,2-s2.0-105035301997,Conference paper,https://openalex.org/W7162322385,DOI,True,True
+Joint PP and PS seismic inversion using predicted PS waves from deep learning,10.1016/j.petsci.2025.08.003,2-s2.0-105019809839,Article,https://openalex.org/W4413110047,DOI,True,False
+A computationally efficient deep learning approach to approximate the 3D-elastic wave equation,10.3997/2214-4609.202520158,2-s2.0-105035091657,Conference paper,https://openalex.org/W4413458923,DOI,True,True
+A Modified Sobolev-Norm Loss for Physics-Informed Seismic Wave Modeling,10.3997/2214-4609.2025643020,2-s2.0-105022695483,Conference paper,https://openalex.org/W4413362000,DOI,True,False
+Latent Representation Learning in Physics-Informed Neural Networks for Full Waveform Inversion,10.1029/2024ea004107,2-s2.0-105016766731,Article,,not found in OpenAlex,True,False
+Combining Physics-Based and Data-Driven Models for Microseismic Velocity Inversion,10.1109/tgrs.2025.3618459,2-s2.0-105018216641,Article,https://openalex.org/W4414856568,DOI,True,True
+Robust full waveform inversion with deep Hessian deblurring,10.1093/gji/ggae378,2-s2.0-86000173975,Article,https://openalex.org/W4403745643,DOI,True,False
+Improved Training Convergence of Seismic Multifrequency Wavefield Simulation Based on GaborPINN With Halton Sequence,10.1109/tgrs.2025.3602025,2-s2.0-105014527760,Article,https://openalex.org/W4413555957,DOI,True,False
+Borehole full-waveform inversion of monopole logging in slow formations: Insights for shear-wave velocity profiling,10.46690/ager.2025.07.07,2-s2.0-105012274093,Article,https://openalex.org/W4412557553,DOI,True,False
+Time-lapse earthquake difference prediction based on physics-informed long short-term memory coupled with interpretability boosting,10.36922/jse025310049,2-s2.0-105020076770,Article,https://openalex.org/W4414970319,DOI,True,True
+Low-Frequency Seismic Data Reconstruction Using Deep-Learning Refined Deconvolution,10.1109/lgrs.2025.3588008,2-s2.0-105012307391,Article,https://openalex.org/W4412403728,DOI,True,True
+Ambient Noise Full Waveform Inversion With Neural Operators,10.1029/2025jb031624,2-s2.0-105020582033,Article,https://openalex.org/W4415687144,DOI,True,True
+Simulation and application of two-dimensional seismic wavefields with random sources using Fourier Neural Operator,10.1016/j.engappai.2025.112773,2-s2.0-105020569399,Article,https://openalex.org/W4415291011,DOI,True,False
+A big data-driven deep-learning method for seismic wavefield separation of vertical seismic profile data,10.1190/geo2024-0244.1,2-s2.0-105018454616,Article,https://openalex.org/W4410304843,DOI,True,True
+Exploring Hybrid Physics-Informed Neural Networks with Quantum Layers for Solving the Wave Equation,10.3997/2214-4609.202539060,2-s2.0-105018058382,Conference paper,https://openalex.org/W4407985200,DOI,True,True
+Physics-informed neural network modeling of one-dimensional wave propagation under broadband and long-duration incident waves,10.1016/j.compgeo.2025.107652,,,https://openalex.org/W4414436850,,False,True
+NUMERICAL MODELING OF THE RISKS OF OIL PLATFORMS,10.51865/jpgt.2025.02.02,,,https://openalex.org/W4417341027,,False,True
+Physics-informed neural networks for acoustic wave propagation,10.17048/fmfai.2025.174,,,https://openalex.org/W4415690158,,False,True
+Research on a fast seismic‐wave simulation method based on Fourier neural operators,10.1002/nsg.70033,,,https://openalex.org/W4417449398,,False,True
+A deep learning-based earthquake simulator: from source and geology to surface wavefields,10.5194/egusphere-egu24-14438,,,https://openalex.org/W4392758348,,False,True
+Bayesian posterior sampling in non-linear seismic inverse problem using deep generative prior,10.22541/essoar.173655494.46692293/v1,,,https://openalex.org/W4406259282,,False,True
+MSSInvNet: a multi-component surface-wave dispersion spectrogram inversion network,10.1016/j.bdes.2025.100029,,,https://openalex.org/W4413854089,,False,True
+PINNs for Learning High-Frequency Elastic Waves in Complex Layered Media,10.21203/rs.3.rs-8006794/v1,,,https://openalex.org/W4416724784,,False,True

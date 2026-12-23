@@ -1,0 +1,86 @@
+{
+  "completed_at_utc": "2026-12-06T19:43:18.353800+00:00",
+  "query_unchanged": "(\"machine learning\" OR \"deep learning\" OR \"neural networks\") AND (\"seismic\" OR \"seismology\") AND \"wave equation\" AND (modeling OR modelling OR model OR simulation)",
+  "openalex_2025": {
+    "field": "title_and_abstract.search",
+    "count": 32,
+    "publication_start": "2025-01-01",
+    "publication_end": "2025-12-31"
+  },
+  "Web_of_Science": {
+    "status": "merged, screening pending",
+    "period": "2018-2025",
+    "query": "TS=(\"machine learning\" OR \"deep learning\" OR \"neural networks\") AND TS=(\"seismic\" OR \"seismology\") AND TS=(\"wave equation\") AND TS=(modeling OR modelling OR model OR simulation) AND PY=(2018-2025)",
+    "export_dates": [
+      "2026-12-06"
+    ],
+    "search_date_note": "Workbook records the export date, not the query or search date",
+    "count_exported": 88,
+    "count_retained": 87,
+    "early_access_only_date_matches": 2,
+    "matched_original_exports": 49,
+    "matched_2025_queries": 24,
+    "matched_openalex_2025_query": 14,
+    "matched_scopus_2025_query": 22,
+    "matched_any_previous_database_search": 73,
+    "new_to_database_searches": 14,
+    "rows_added_to_candidate_table": 35,
+    "already_in_selected_corpus": 22,
+    "work_matching": "DOI, then exact normalised title if at least one DOI is missing"
+  },
+  "SEG_Library": {
+    "status": "not searched",
+    "reason": "No institutional access, and HTTP 403 security verification"
+  },
+  "Scopus_2025": {
+    "status": "collected",
+    "export_file": "scopus_2025_export.csv",
+    "query": "TITLE-ABS-KEY(\"machine learning\" OR \"deep learning\" OR \"neural networks\") AND TITLE-ABS-KEY(\"seismic\" OR \"seismology\") AND TITLE-ABS-KEY(\"wave equation\") AND TITLE-ABS-KEY(modeling OR modelling OR model OR simulation) AND PUBYEAR = 2025, limited to English articles, conference papers and book chapters",
+    "count": 38,
+    "matched_in_openalex": 37,
+    "also_in_openalex_2025_search": 24,
+    "not_found_in_openalex": 1
+  },
+  "snowballing": {
+    "status": "first round collected, screening and further rounds pending",
+    "seed_dataset": "selected_piml_wave_propagation_seismology_review_dataset.csv",
+    "seed_count": 40,
+    "resolved_seed_count": 38,
+    "unresolved_seeds": [
+      "Physics-Guided Unsupervised Deep-Learning Seismic Inversion With Uncertainty Quantification",
+      "An empirical analysis of the influence of seismic data modeling for estimating velocity models with fully convolutional networks"
+    ],
+    "citation_edges": 2960,
+    "references_without_metadata": [
+      "https://openalex.org/W2891542121",
+      "https://openalex.org/W4206194872",
+      "https://openalex.org/W4213182488",
+      "https://openalex.org/W6912431181",
+      "https://openalex.org/W6922401734",
+      "https://openalex.org/W6925440912",
+      "https://openalex.org/W6939767582",
+      "https://openalex.org/W6950165459",
+      "https://openalex.org/W6958639360",
+      "https://openalex.org/W6968829375",
+      "https://openalex.org/W6986143304",
+      "https://openalex.org/W7033025939",
+      "https://openalex.org/W7033299797",
+      "https://openalex.org/W7053342275",
+      "https://openalex.org/W7100178970",
+      "https://openalex.org/W7100260425"
+    ]
+  },
+  "candidate_count_all_years": 2301,
+  "pdf_priority_count": 599,
+  "metadata_priority_rule": "Search-update query hits or title/abstract containing a seismic/full-waveform/wavefield term and a neural/learning/PINN/differentiable/automatic differentiation/autodiff/AdjointNet term, within 2018-2025, excluding already-selected titles. This prioritises downloads, not eligibility.",
+  "corpus_modified": false,
+  "pdf_verification": {
+    "verified_at_utc": "2026-12-06T20:21:58.597365+00:00",
+    "readable_files": 177,
+    "distinct_file_hashes": 177,
+    "manual_title_checks": 26,
+    "download_failures": 68,
+    "without_oa_pdf_url": 352,
+    "identity_and_version_review": "pending"
+  }
+}

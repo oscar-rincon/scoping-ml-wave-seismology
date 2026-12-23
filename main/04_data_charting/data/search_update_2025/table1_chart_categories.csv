@@ -1,0 +1,61 @@
+Table number,Citation key,Problem Type,Equation,Dimensionality,Data,ML framework,Standard method
+1,moseley_deep_2020,Forward,Acoustic,2D,Synthetic,TensorFlow and PyTorch,FD
+2,das_surrogate_2018,Forward,Elastic,3D,Synthetic,MATLAB,PS
+3,yang_seismic_2021,Forward and inverse,Acoustic,2D,Synthetic,Not reported,SEM
+4,li_solving_2023,Forward,Helmholtz,2D,Synthetic,Not reported,FD
+5,huang_learned_2025,Forward,Helmholtz,2D,Synthetic,Not reported,FD
+6,yang_rapid_2023,Forward and inverse,Elastic,2D,Synthetic,Not reported,FD
+7,lehmann_multiple-input_2025,Forward,Elastic,3D,Synthetic,Not reported,SEM
+8,wang_memory_2023,Inverse,Acoustic,2D and 3D,Synthetic,PyTorch,FD
+9,richardson_seismic_2018,Inverse,Acoustic,1D and 2D,Synthetic,TensorFlow,FD
+10,sun_theory-guided_2020,Inverse,Acoustic,1D and 2D,Synthetic,TensorFlow,FD
+11,lu_seismic_2023,Inverse,Acoustic,2D,Synthetic,Not reported,FD
+12,zhang_seismic_2024,Inverse,Acoustic,2D,Synthetic,Not reported,FD
+13,ji_efficient_2024,Forward,Acoustic and Elastic,3D,Synthetic,cuDNN,FD
+14,dhara_elastic-adjointnet_2022,Inverse,Elastic,2D,Synthetic,PyTorch,FD
+15,gao_underground_2024,Inverse,Elastic,2D,Synthetic,PyTorch,FD
+16,feng_intriguing_2022,Inverse,Acoustic,2D,Synthetic,PyTorch,Not reported
+17,brandolin_pinnslope_2024,Inverse,Local plane-wave,2D,Both,Not reported,Not reported
+18,guo_parametric_2024,Inverse,Elastic,2D,Synthetic,Not reported,FD
+19,xu_physics_2019,Inverse,Acoustic,2D,Synthetic,Not reported,FD
+20,song_wavefield_2022,Forward and inverse,Helmholtz,2D,Synthetic,Not reported,FD
+21,moseley_solving_2020,Forward,Acoustic,2D,Synthetic,Not reported,FD
+22,song_simulating_2023,Forward,Helmholtz,2D,Synthetic,TensorFlow,FD
+23,rasht-beheshtPhysicsInformedNeuralNetworks2022,Forward and inverse,Acoustic,2D,Synthetic,TensorFlow,SEM
+24,ren_seismicnet_2024,Forward,Elastic,2D,Synthetic,Not reported,FEM
+25,karimpouli_physics_2020,Inverse,Acoustic and Elastic,1D,Synthetic,Not reported,FD
+26,zou_seismic_2024,Forward,Acoustic,2D,Synthetic,Not reported,FD
+27,taufik_latent_2025,Inverse,Helmholtz,2D,Synthetic,Not reported,Not reported
+28,zhu_integrating_2021,Inverse,Acoustic,1D and 2D,Synthetic,TensorFlow,Not reported
+29,zhang_autoencoded_2023,Inverse,Elastic,2D,Both,Not reported,FD
+30,fang_shear-wave_2024,Inverse,Poroelastic,1D,Real,PyTorch,rock-physics model
+31,roncoroni_synthetic_2021,Forward,Acoustic,1D,Synthetic,Keras,FD
+32,xiong_deep-neural-networks-based_2022,Forward,Biot--squirt,1D,Synthetic,PyTorch,FD
+33,hateley_deep_2020,Inverse,Elastic,1D and 2D,Synthetic,Keras and TensorFlow,FGA and SEM
+34,deng_openfwi_2022,Inverse,Acoustic,2D and 3D,Synthetic,Not reported,FD
+35,yang_fwigan_2023,Inverse,Acoustic,2D,Synthetic,PyTorch,FD
+36,mosser_stochastic_2020,Inverse,Acoustic,2D,Synthetic,Not reported,FD
+37,fu_seismic_2019,Inverse,Acoustic,2D,Synthetic,MATLAB,FD
+38,alfarhan_robust_2024,Inverse,Acoustic,2D,Both,PyTorch,FD
+39,wang_velocity_2018,Inverse,Acoustic,2D,Synthetic,PyTorch,FD
+40,yang_deep-learning_2019,Inverse,Acoustic,2D,Synthetic,PyTorch,FD
+41,ren_physics-based_2020,Inverse,Acoustic,2D,Synthetic,PyTorch,FD
+42,sun_accelerating_2022,Forward and inverse,Acoustic,2D,Both,Not reported,SEM
+43,zhang_seismic_2023,Inverse,Acoustic,2D,Synthetic,Not reported,FD
+44,gelboim_encoder-decoder_2023,Inverse,Acoustic,3D,Synthetic,PyTorch,Not reported
+45,lahivaara_deep_2022,Inverse,Elastic and poroviscoelastic,2D,Synthetic,Not reported,DG
+46,cao_near-real-time_2020,Inverse,Helmholtz and time domain,3D,Both,TensorFlow,FD
+47,zou_ambient_2025,Forward and inverse,Elastic,2D,Both,PyTorch,SEM
+48,auriol_sensing_2021,Inverse,Acoustic,1D,Synthetic,scikit-learn,Not reported
+49,perrone_integrating_2025,Forward,Elastic,3D,Synthetic,Not reported,SEM
+50,huang_applying_2022,Inverse,Acoustic,2D,Synthetic,PyTorch,FD
+51,zou_deep_2023,Forward and inverse,Elastic and Helmholtz,2D and 3D,Synthetic,PyTorch,SEM
+52,lehmann_fourier_2024,Forward,Elastic,3D,Synthetic,Not reported,SEM
+53,obrien_imaging_2023,Forward and inverse,Elastic,2D,Synthetic,PyTorch,lattice method
+54,park_low-frequency_2024,Inverse,Acoustic,2D,Both,Not reported,FD
+55,li_globaltomo_2025,Forward and inverse,Acoustic and elastic,3D,Synthetic,Not reported,SEM
+56,song_high-frequency_2022,Forward,Helmholtz,2D,Synthetic,Not reported,FD
+57,kong_reducing_2025,Forward,Elastic,3D,Synthetic,Not reported,SEM
+58,campos_empirical_2019,Inverse,Acoustic,2D,Synthetic,Not reported,FD
+59,zhang_physics-guided_2023,Inverse,Acoustic,1D,Synthetic,TensorFlow,Not reported
+60,lehmann_uncertainty_2024,Forward,Elastic,3D,Both,Not reported,SEM
