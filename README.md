@@ -90,7 +90,6 @@ conda list -n ml-seismic-waves-env
 
   ![PINN convergence](main/06_PINNs_Helmholz2D/figs/pinn_helmholtz2D_convergence.svg)
 
-The [PRISMA-ScR checklist (DOCX)](PRISMA-ScR-Fillable-Checklist.docx) has the current manuscript page references. The [PDF](PRISMA-ScR-Fillable-Checklist.pdf) is from the prior revision.
 
 ## Citation
 
