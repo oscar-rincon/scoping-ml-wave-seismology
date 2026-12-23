@@ -64,33 +64,6 @@ To verify the packages installed in your `ml-seismic-waves-env` conda environmen
 conda list -n ml-seismic-waves-env
  ```
 
-## Repository Organisation
-
-- [Finite differences for the 2D Helmholtz equation](main/01_finite_difference_Helmholtz2D/): standard numerical method example.
-
-  ![Finite-difference convergence](main/01_finite_difference_Helmholtz2D/figs/helmholtz2D_convergence.svg)
-
-- [Publication and framework trends](main/02_publication_trends_ml_wave_frameworks/): Scopus and Google Trends data through 2025.
-
-  ![Publication and framework trends](main/02_publication_trends_ml_wave_frameworks/figs/publication_trends_ml_wave_frameworks.svg)
-
-- [Universal approximation](main/03_universal_approximation_demo/): a single-hidden-layer network example.
-
-  ![Universal approximation example](main/03_universal_approximation_demo/figs/universal_approximation_demo.svg)
-
-- [Data charting](main/04_data_charting/): the 60-study dataset, search audit, and scripts to regenerate the [manuscript charts](main/04_data_charting/figs/update_2025/) and [updated search workflow](figures/scheme_workflow_review_update.pdf).
-
-  ![Document types and publications per year for the 60 included studies](main/04_data_charting/figs/update_2025/item_types_and_publications_per_year.svg)
-
-- [Seismic inversion](main/05_seismic_inverse/): seismic inversion example and Overthrust velocity model.
-
-  ![Seismic inversion example](main/05_seismic_inverse/figs/seismic_inverse.svg)
-
-- [PINNs for the 2D Helmholtz equation](main/06_PINNs_Helmholz2D/): convergence and comparisons with finite differences.
-
-  ![PINN convergence](main/06_PINNs_Helmholz2D/figs/pinn_helmholtz2D_convergence.svg)
-
-
 ## Citation
 
 If you use this repository, its methods, or any of its figures, please cite the relevant work listed in [CITATIONS.md](CITATIONS.md).  
